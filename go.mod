@@ -4,6 +4,7 @@ go 1.26.4
 
 require (
 	github.com/cenkalti/backoff/v4 v4.3.0
+	github.com/cenkalti/backoff/v7 v7.0.3
 	github.com/siderolabs/discovery-api v0.2.1
 	github.com/siderolabs/gen v0.8.8
 	github.com/stretchr/testify v1.12.1
