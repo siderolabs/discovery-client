@@ -116,6 +116,11 @@ func TestSmokeTest(t *testing.T) {
 			Hostname:    "host1",
 			Nodename:    "node1",
 			MachineType: "controlplane",
+			Topology: &clientpb.Topology{
+				Provider: "aws",
+				Region:   "us-east-1",
+				Zone:     "us-east-1a",
+			},
 		},
 	}
 
